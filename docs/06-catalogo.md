@@ -184,7 +184,7 @@ Qual a capital do Brasil?
 
 ## Estagiário Trabalhista
 
-📁 [`skills/estagiario-trabalhista`](../skills/estagiario-trabalhista/)
+📁 [`skills/estagiario-trabalhista`](../skills/estagiario-trabalhista/) · 🌐 [Página de apresentação](https://oliveiracarlosadv.github.io/InteligenciaClaude/estagiario-trabalhista/)
 
 **Faz:** reclamação trabalhista (celetista e doméstico), contestação, incidentes processuais, recursos, réplica e razões finais. Todo tópico sai em três parágrafos: fato, fundamento (Constituição, CLT, súmulas do STF e do TST, OJs e, se houver, STJ) e pedido.
 **Observação:** entrega, junto com a peça, um relatório ao advogado com dados faltantes, pontos frágeis e precedentes a conferir.

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estagiário Trabalhista</title>
+<meta name="claude:search" content="Página de apresentação da skill Estagiário Trabalhista para o Claude. Mostra como cada tópico de uma petição trabalhista é escrito em fato, fundamento e pedido, com exemplos que mudam ao toque, e ensina a baixar e instalar. Visual azul de carteira de trabalho, com uma folha de petição marcada a caneta. Landing page de ferramenta jurídica.">
+<meta name="description" content="Skill gratuita para o Claude que redige reclamações, contestações, incidentes e recursos trabalhistas em fato, fundamento e pedido.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Zilla+Slab:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--blue:light-dark(#1f56b5,#153a7c);--deep:light-dark(#143b80,#0c2553);--bg:light-dark(#fff,#0a1a38);--ink:light-dark(#13213c,#eaf0fb);--soft:light-dark(#4a5873,#b3c1dc);--line:light-dark(#c9d5ea,#2a4270);--link:light-dark(#1a4ba1,#9fc1ff);
+--f:#ffe066;--u:#a9dcff;--p:#ffb3a1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,60px);font-weight:700}
+h2{font-size:clamp(30px,3.8vw,44px);font-weight:600;margin-bottom:16px}
+h3{font-size:23px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--link)}
+.band{padding:clamp(44px,6vw,84px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+.blue{background:var(--blue);color:#fff}.deep{background:var(--deep);color:#fff}
+.blue a,.deep a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;margin-bottom:clamp(28px,4vw,52px)}
+nav b{font:700 21px "Zilla Slab",Georgia,serif;margin-right:auto}
+nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{padding-top:18px}
+.hero .in>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,68px);align-items:center}
+.hero p{font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid #fff}
+.blue .btn.main,.deep .btn.main{background:#ffe066;border-color:#ffe066;color:#13213c}
+:focus-visible{outline:3px solid #ffb3a1;outline-offset:3px}
+.sheet{background:#fff;color:#18202f;padding:clamp(18px,2.6vw,34px);box-shadow:14px 14px 0 var(--deep);font:16px/1.65 "Zilla Slab",Georgia,serif}
+.sheet h2{font-size:21px;margin:16px 0 14px;text-align:center}
+.sheet p{margin:0 0 15px}
+.sheet small{font:600 14px "Public Sans",sans-serif;display:block;margin-bottom:2px}
+mark{color:inherit;padding:2px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.f{background:var(--f)}.u{background:var(--u)}.p{background:var(--p)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:600 15px "Public Sans",sans-serif;min-height:44px;padding:8px 13px;border:1.5px solid #1f56b5;border-radius:5px;background:#fff;color:#143b80;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#143b80;color:#fff}
+.note{font:14px/1.5 "Public Sans",sans-serif;color:#4a5873;margin:0!important}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,4vw,56px)}
+.pecas>div{border-top:2px solid var(--line);padding-top:18px}
+.pecas p,.fecha p{color:var(--soft);margin:0}
+.lead{font-size:19px;color:var(--soft);margin-bottom:32px}
+.deep .lead{color:#d5e1f7}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:15px 16px 15px 0;border-bottom:1px solid #ffffff40}
+td:first-child{font:600 20px "Zilla Slab",serif}
+th mark{color:#13213c;padding:4px 9px;font-weight:700}
+ol{margin:0;padding-left:1.3em}li{margin-bottom:9px;padding-left:4px}
+.code{display:flex;gap:12px;align-items:flex-start;background:#0c1f45;color:#eaf0fb;border-radius:6px;padding:14px;margin:14px 0}
+.code code{flex:1;font:14px/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.copy{flex:none;font:600 14px "Public Sans",sans-serif;min-height:44px;padding:8px 14px;border:0;border-radius:5px;background:#ffe066;color:#13213c;cursor:pointer}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:17px 0;font:600 21px/1.3 "Zilla Slab",serif}
+details p{color:var(--soft)}
+footer p{margin:0 0 6px;font-size:16px}
+@media(max-width:860px){.hero .in>div,.two{grid-template-columns:minmax(0,1fr)}.sheet{box-shadow:8px 8px 0 var(--deep)}nav b{width:100%}}
+@media(max-width:640px){thead{display:none}tr{display:block;padding:16px 0;border-bottom:1px solid #ffffff40}td{display:block;border:0;padding:4px 0}td[data-l]::before{content:attr(data-l) ": ";font-weight:700}.code{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band blue hero"><div class="in">
+<nav><b>Estagiário Trabalhista</b><a href="#faz">O que faz</a><a href="#regra">Como escreve</a><a href="#instalar">Instalar</a><a href="#duvidas">Dúvidas</a></nav>
+<div>
+<section>
+<h1>A petição trabalhista em fato, fundamento e pedido</h1>
+<p style="margin-top:20px">Uma skill gratuita que ensina o Claude a redigir reclamações, contestações, incidentes e recursos trabalhistas. Você entrega os documentos do caso. Ele devolve a minuta e a lista do que falta conferir.</p>
+<div class="btns"><a class="btn main" href="https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/estagiario-trabalhista.zip">Baixar a skill (.zip)</a><a class="btn" href="#instalar">Ver como instalar</a></div>
+</section>
+<section class="sheet" aria-label="Exemplo de tópico">
+<div class="tabs" id="tabs"></div>
+<div aria-live="polite"><h2 id="t">DO INTERVALO INTRAJORNADA</h2>
+<small>Fato</small><p><mark class="f" id="f">O reclamante trabalhava dez horas por dia e tinha apenas 40 minutos de intervalo, conforme os registros de ponto anexos.</mark></p>
+<small>Fundamento</small><p><mark class="u" id="u">O art. 71 da CLT garante ao menos uma hora de intervalo em jornada superior a seis horas. O § 4º manda indenizar o tempo suprimido, com acréscimo de 50%.</mark></p>
+<small>Pedido</small><p><mark class="p" id="p">Ante o exposto, requer a condenação da reclamada ao pagamento de 20 minutos por dia trabalhado, com adicional de 50%, no valor de R$ [valor calculado].</mark></p></div>
+<p class="note">Exemplos ilustrativos, com fatos fictícios.</p>
+</section>
+</div></div></header>
+
+<main>
+<section class="band" id="faz"><div class="in">
+<h2>Para que serve</h2>
+<p class="lead">Para tirar a minuta da página em branco. O advogado define a estratégia, revisa e assina.</p>
+<div class="two pecas">
+<div><h3>Reclamação trabalhista</h3><p>Empregado celetista ou doméstico: vínculo, rescisão indireta, verbas rescisórias, jornada, adicionais, acidente, estabilidade e dano extrapatrimonial.</p></div>
+<div><h3>Contestação</h3><p>Preliminares que cabem no caso, prescrição e resposta a cada pedido, com o ônus da prova de cada parte.</p></div>
+<div><h3>Incidentes</h3><p>Tutela de urgência, exceção de incompetência, desconsideração da personalidade jurídica, exibição de documentos, embargos e execução.</p></div>
+<div><h3>Recursos</h3><p>Embargos de declaração, recurso ordinário, contrarrazões, agravo de petição, agravo de instrumento e recurso de revista.</p></div>
+</div></div></section>
+
+<section class="band deep" id="regra"><div class="in">
+<h2>Três parágrafos, em qualquer peça</h2>
+<p class="lead">O fundamento segue sempre a mesma ordem: Constituição, CLT, súmulas do STF e do TST, orientações jurisprudenciais e, se houver, STJ.</p>
+<table><thead><tr><th>Peça</th><th><mark class="f">Fato</mark></th><th><mark class="u">Fundamento</mark></th><th><mark class="p">Pedido</mark></th></tr></thead><tbody>
+<tr><td>Reclamação</td><td data-l="Fato">O que ocorreu no contrato</td><td data-l="Fundamento">A norma que garante o direito</td><td data-l="Pedido">Condenação da reclamada</td></tr>
+<tr><td>Contestação</td><td data-l="Fato">O que foi alegado e o que ocorreu</td><td data-l="Fundamento">A norma que afasta o direito</td><td data-l="Pedido">Improcedência</td></tr>
+<tr><td>Incidente</td><td data-l="Fato">O fato que o motiva</td><td data-l="Fundamento">A norma que o autoriza</td><td data-l="Pedido">A providência pretendida</td></tr>
+<tr><td>Recurso</td><td data-l="Fato">O que a sentença decidiu e a prova dos autos</td><td data-l="Fundamento">A norma violada</td><td data-l="Pedido">Reforma ou anulação</td></tr>
+</tbody></table></div></section>
+
+<section class="band"><div class="in two fecha">
+<div><h2>O que é conferido antes da entrega</h2><ol>
+<li>Cada tópico de mérito tem um pedido, com o mesmo valor.</li>
+<li>Datas, salário, avos e soma batem em toda a peça.</li>
+<li>Reclamante e reclamada não estão trocados.</li>
+<li>Há uma só tese para o fim do contrato.</li>
+<li>Só entram os tópicos processuais que o caso pede.</li></ol></div>
+<div><h2>O que vem junto com a peça</h2>
+<p>Um relatório ao advogado, separado da petição, com os dados que faltaram, os documentos a juntar, os pontos frágeis e os precedentes a confirmar.</p>
+<p style="margin-top:14px">A instrução é não inventar: dado ausente aparece entre colchetes, e julgado não confirmado recebe um aviso. Como toda inteligência artificial, o Claude pode errar. Confira tudo antes do protocolo.</p></div>
+</div></section>
+
+<section class="band blue" id="instalar"><div class="in">
+<h2>Como instalar</h2>
+<div class="two">
+<div><h3>No navegador ou no Claude Desktop</h3><ol>
+<li><a href="https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/estagiario-trabalhista.zip">Baixe o arquivo .zip</a> e não descompacte.</li>
+<li>No Claude, abra <b>Configurações → Capacidades</b> e ligue a execução de código.</li>
+<li>Abra <b>Personalizar → Skills</b>, clique em <b>+</b> e em <b>Criar skill</b>.</li>
+<li>Escolha <b>Enviar uma skill</b> e selecione o arquivo.</li>
+<li>Confira se a chave ao lado da skill está ligada.</li></ol></div>
+<div><h3>No Claude Code</h3><p>Cole no Terminal do Mac ou do Linux e abra uma nova sessão:</p>
+<div class="code"><code>mkdir -p ~/.claude/skills/estagiario-trabalhista && curl -fsSL https://raw.githubusercontent.com/oliveiracarlosadv/InteligenciaClaude/main/skills/estagiario-trabalhista/SKILL.md -o ~/.claude/skills/estagiario-trabalhista/SKILL.md</code><button class="copy">Copiar</button></div>
+<p>Para Windows e outras formas, veja o <a href="https://github.com/oliveiracarlosadv/InteligenciaClaude/blob/main/docs/02-instalacao.md">guia de instalação</a>.</p></div>
+</div></div></section>
+
+<section class="band"><div class="in">
+<h2>Comece com um destes pedidos</h2>
+<p class="lead">Copie, troque pelos dados do caso e anexe os documentos.</p>
+<div id="ex"></div></div></section>
+
+<section class="band" id="duvidas" style="padding-top:0"><div class="in">
+<h2>Dúvidas</h2>
+<details open><summary>Substitui o advogado?</summary><p>Não. A skill prepara minutas. A estratégia, a revisão, a assinatura e o protocolo são do advogado.</p></details>
+<details><summary>Quanto custa?</summary><p>A skill é gratuita, com licença CC BY 4.0: pode usar e adaptar, com crédito ao autor. O uso do Claude segue o plano da sua conta.</p></details>
+<details><summary>E os dados do meu cliente?</summary><p>A skill é um arquivo de instruções e não contém dados de clientes. O que você anexa vai para a sua conta do Claude. Revise as configurações de privacidade e envie só o necessário, sempre com atenção ao sigilo profissional.</p></details>
+<details><summary>Ela calcula as verbas?</summary><p>Faz contas a partir das datas e valores informados e mostra a soma. Confira o resultado em um sistema de cálculo trabalhista, como o PJe-Calc.</p></details>
+<details><summary>As súmulas citadas estão atualizadas?</summary><p>A skill registra mudanças recentes, como súmulas canceladas pelo TST em 2025, e pede a conferência no site do tribunal. A jurisprudência muda, e essa verificação continua necessária.</p></details>
+</div></section>
+</main>
+
+<footer class="band deep"><div class="in">
+<h2>Leve para o seu próximo caso</h2>
+<div class="btns" style="margin:0 0 34px"><a class="btn main" href="https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/estagiario-trabalhista.zip">Baixar a skill (.zip)</a><a class="btn" href="https://github.com/oliveiracarlosadv/InteligenciaClaude/tree/main/skills/estagiario-trabalhista">Ver no GitHub</a></div>
+<p>Criada por Carlos A. A. Oliveira, advogado, OAB/PA 33.996, Belém-PA. Instagram: <a href="https://www.instagram.com/oliveiracarlosadv/">@oliveiracarlosadv</a></p>
+<p>Projeto independente, sem vínculo com a Anthropic, criadora do Claude.</p>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const T=[
+["Intervalo","DO INTERVALO INTRAJORNADA",$('f').textContent,$('u').textContent,$('p').textContent],
+["Horas extras","DAS HORAS EXTRAS","A reclamante trabalhava de segunda a sábado, das 8h às 18h, com uma hora de intervalo. Cumpria 54 horas por semana e não recebia pelas excedentes, conforme as mensagens anexas.","O art. 7º, XIII e XVI, da Constituição e os arts. 58 e 59 da CLT limitam a jornada a 8 horas diárias e 44 semanais, com adicional mínimo de 50% sobre as excedentes.","Ante o exposto, requer a condenação da reclamada ao pagamento das horas excedentes, com adicional de 50% e reflexos, no valor de R$ [valor calculado]."],
+["Multa do art. 477","DA MULTA DO ART. 477 DA CLT","O contrato terminou em 2 de março. As verbas rescisórias só foram pagas em 30 de março, conforme o comprovante anexo.","O art. 477, § 6º, da CLT fixa o prazo de dez dias para o pagamento. O § 8º impõe multa de um salário em favor do empregado quando há atraso.","Ante o exposto, requer a condenação da reclamada ao pagamento da multa de um salário, no valor de R$ [valor calculado]."],
+["Contestação","DA MULTA DO ART. 477 DA CLT","O reclamante alega atraso na rescisão. O contrato terminou em 2 de março, e o pagamento integral ocorreu em 9 de março, conforme o comprovante anexo.","O art. 477, § 6º, da CLT concede dez dias para o pagamento. Cumprido o prazo, não incide a multa do § 8º.","Ante o exposto, requer a improcedência do pedido de multa do art. 477 da CLT."]];
+$('tabs').innerHTML=T.map((x,i)=>`<button aria-pressed="${!i}">${x[0]}</button>`).join('');
+const B=[...$('tabs').children];
+B.forEach((b,i)=>b.onclick=()=>{B.forEach(c=>c.setAttribute('aria-pressed',c===b));['t','f','u','p'].forEach((k,j)=>$(k).textContent=T[i][j+1])});
+$('ex').innerHTML=["Faça a reclamação trabalhista com os documentos anexos. Antes de redigir, liste o que falta.","Escreva só o tópico de horas extras: segunda a sábado, das 8h às 18h, uma hora de intervalo, salário de R$ 2.000,00.","Conteste esta inicial em nome da empresa, pedido por pedido.","Revise este recurso ordinário e aponte os fundamentos da sentença que não foram atacados."].map(x=>`<div class="code"><code>${x}</code><button class="copy">Copiar</button></div>`).join('');
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const c=b.previousElementSibling;try{await navigator.clipboard.writeText(c.textContent);b.textContent='Copiado'}catch{getSelection().selectAllChildren(c);b.textContent='Selecionado'}setTimeout(()=>b.textContent='Copiar',1800)});
+}
+</script>
+</body></html>

@@ -59,7 +59,7 @@ As skills vão para `~/.claude/skills/`. Depois, abra uma nova sessão e digite 
 | Skill | Para que serve |
 |---|---|
 | [AdvogadoTrabalhistaCAAO](skills/advogadotrabalhistacaao/) | Consultas trabalhistas, petições, contestações, recursos e compliance |
-| [Estagiário Trabalhista](skills/estagiario-trabalhista/) | Reclamação, contestação, incidentes e recursos, com cada tópico em fato, fundamento e pedido |
+| [Estagiário Trabalhista](skills/estagiario-trabalhista/) | Reclamação, contestação, incidentes e recursos, com cada tópico em fato, fundamento e pedido. **[Conheça a página](https://oliveiracarlosadv.github.io/InteligenciaClaude/estagiario-trabalhista/)** |
 | [especialista-escala-5x2](skills/especialista-escala-5x2/) | Montagem, validação e cálculo de escalas de trabalho 5x2 |
 | [SSTSEMSTSegPrev_CAAO](skills/sstsemstsegprev-caao/) | Segurança e Saúde no Trabalho, NRs e investigação de acidentes |
 
