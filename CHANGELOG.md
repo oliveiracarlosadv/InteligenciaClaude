@@ -7,6 +7,7 @@ Formato: a versão mais recente fica no topo. Os `.zip` de cada versão estão e
 ### Adicionado
 - Skill `estagiario-trabalhista`: reclamação, contestação, incidentes e recursos trabalhistas, com todo tópico em fato, fundamento e pedido.
 - [Página de apresentação](https://oliveiracarlosadv.github.io/InteligenciaClaude/estagiario-trabalhista/) do Estagiário Trabalhista.
+- [Site com todas as skills](https://oliveiracarlosadv.github.io/InteligenciaClaude/), por área, com busca e download, e botão de acesso no README.
 
 ## v1.8.0 — 19/11/2026
 

@@ -1,5 +1,7 @@
 # InteligenciaClaude
 
+<a href="https://oliveiracarlosadv.github.io/InteligenciaClaude/"><img src="docs/botao-site.svg" alt="Acessar o site das skills" height="60"></a>
+
 Biblioteca de **skills para o Claude** voltadas à advocacia, à gestão de pessoas e à produção técnica, criadas por **Carlos A. A. Oliveira — OAB/PA 33996**.
 
 Uma skill é um conjunto de instruções em Markdown que ensina o Claude a trabalhar de um jeito específico: como um advogado previdenciarista, como um pesquisador de jurisprudência, como um revisor de textos. Você instala uma vez e o Claude passa a usá-la sempre que o assunto aparecer.
