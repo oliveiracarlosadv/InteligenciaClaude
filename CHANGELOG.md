@@ -2,6 +2,11 @@
 
 Formato: a versão mais recente fica no topo. Os `.zip` de cada versão estão em [Releases](https://github.com/oliveiracarlosadv/InteligenciaClaude/releases).
 
+## v1.9.0 — 28/12/2026
+
+### Adicionado
+- Skill `estagiario-trabalhista`: reclamação, contestação, incidentes e recursos trabalhistas, com todo tópico em fato, fundamento e pedido.
+
 ## v1.8.0 — 19/11/2026
 
 ### Corrigido

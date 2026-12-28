@@ -30,6 +30,7 @@ Cada skill tem um **`.zip` pronto**, no formato que o Claude aceita. Clique no l
 | RevisaoTecnicaArtigosQuimicaEN | [revisaotecnicaartigosquimicaen.zip](https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/revisaotecnicaartigosquimicaen.zip) |
 | SSTSEMSTSegPrev_CAAO | [sstsemstsegprev-caao.zip](https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/sstsemstsegprev-caao.zip) |
 | resposta-objetiva | [resposta-objetiva.zip](https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/resposta-objetiva.zip) |
+| Estagiário Trabalhista | [estagiario-trabalhista.zip](https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/estagiario-trabalhista.zip) |
 | especialista-escala-5x2 | [especialista-escala-5x2.zip](https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/especialista-escala-5x2.zip) |
 | gerador-de-skills-juridicas | [gerador-de-skills-juridicas.zip](https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/gerador-de-skills-juridicas.zip) |
 | Social Media para ADVs | [social-media-para-advs.zip](https://github.com/oliveiracarlosadv/InteligenciaClaude/releases/latest/download/social-media-para-advs.zip) |

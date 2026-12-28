@@ -7,6 +7,7 @@
 
 **👷 Direito do Trabalho e Segurança do Trabalho**
 - [AdvogadoTrabalhistaCAAO](#advogadotrabalhistacaao)
+- [Estagiário Trabalhista](#estagiário-trabalhista)
 - [especialista-escala-5x2](#especialista-escala-5x2)
 - [SSTSEMSTSegPrev_CAAO](#sstsemstsegprev_caao)
 
@@ -178,6 +179,18 @@ Qual a capital do Brasil?
 
 **Exemplo de pedido:**
 - "Use a resposta-objetiva: qual o prazo da apelação no CPC?"
+
+---
+
+## Estagiário Trabalhista
+
+📁 [`skills/estagiario-trabalhista`](../skills/estagiario-trabalhista/)
+
+**Faz:** reclamação trabalhista (celetista e doméstico), contestação, incidentes processuais, recursos, réplica e razões finais. Todo tópico sai em três parágrafos: fato, fundamento (Constituição, CLT, súmulas do STF e do TST, OJs e, se houver, STJ) e pedido.
+**Observação:** entrega, junto com a peça, um relatório ao advogado com dados faltantes, pontos frágeis e precedentes a conferir.
+**Exemplos de pedido:**
+- "Faça a reclamação trabalhista com estes documentos."
+- "Escreva o tópico de horas extras: segunda a sábado, das 12h às 22h, 40 minutos de intervalo."
 
 ---
 
